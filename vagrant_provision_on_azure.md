@@ -7,6 +7,10 @@
 
 `--NotebookApp.token=myImpossiblyHardToGuessToken`
 
+2.5 Disable provisioning of the Mongo shard activity for now (it often struggles to seed properly). In the downloaded file `tm351vm/build/monolithic_build.sh`, comment out with a `#` prefix the line:
+
+`# source $BUILDDIR/mongo/sharded/mongo_cluster.sh`
+
 3. On the command line: 
 
 ```
