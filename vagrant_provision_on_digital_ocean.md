@@ -14,7 +14,7 @@ A version of the TM351 VM can be provisioned on Digital Ocean in the following w
 
 - create an ssh key pair by running `ssh-keygen -t rsa` — this should create the keypair in ~/.ssh/id_rsa` .
 
-- add some security... open the system config file `jupyter-base/services/jupyter.service` in an editor and at the end of the `ExecStart` line change it to something like:
+- add some security... open the system config file `tm351vm/build/jupyter-base/services/jupyter.service` in an editor and at the end of the `ExecStart` line change it to something like:
 
 `--NotebookApp.token=myImpossiblyHardToGuessToken`
 
