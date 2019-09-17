@@ -16,7 +16,7 @@ A version of the TM351 VM can be provisioned on Digital Ocean in the following w
 
 `--NotebookApp.token=myImpossiblyHardToGuessToken`
 
-- disable provisioning of the Mongo shard activity for now (it often struggles to seed properly). In the  downloaded file `tm351vm/build/monolithic_build.sh`, comment out by using a # prefix the line:
+- disable provisioning of the Mongo shard activity for now (it often struggles to seed properly). In the  downloaded file `tm351vm/build/monolithic_build.sh`, comment out with a `#` prefix the line:
 
 `# source $BUILDDIR/mongo/sharded/mongo_cluster.sh`
 
