@@ -8,6 +8,7 @@ Free credits for using such services are often available. For example, a range o
 
 
 - [[Manual installation on Azure|build_on_azure]]
+- [[vagrant provisioning on Azure|vagrant_provision_on_azure]]
 - [[vagrant provisioning on Digital Ocean|vagrant_provision_on_digital_ocean]] 
 
 
