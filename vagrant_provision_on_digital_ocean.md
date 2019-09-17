@@ -20,6 +20,13 @@ A version of the TM351 VM can be provisioned on Digital Ocean in the following w
 
 `# source $BUILDDIR/mongo/sharded/mongo_cluster.sh`
 
+- copy the `Vagrantfile.build` file to `Vagrantfile`; from the command line:
+
+```
+cd tm351vm
+cp Vagrantfile.build Vagrantfile
+```
+
 - run `vagrant up --provisioner digital_ocean` and keep a note of the IP address that is assigned to the Droplet
 
 > If there are old ssh keys in DO they may need deleting. For example, if provisioning *really* hangs after the IP address assigned (it takes a long time to get passed this step even on a good day...) delete any pre-existing `ssh` key named `Vagrant` from https://cloud.digitalocean.com/settings/security
@@ -31,3 +38,9 @@ Go to `IPADDRESS:8888` (i.e. port `8888`) and you should see the notebook.
 You can use your token (`myImpossiblyHardToGuessToken`) to log in (at the bottom of the page, you could enter the token and set an easier to remember password).
 
 To get to OpenRefine, use `IPaddress:8888/port/3334/` (the trailing slash is required or the styling breaks).
+
+The normal vagrant commands work for managing the droplet althoiugh if you halt a droplet *you will still pay for it*.
+
+To destroy the droplet and remove it from Digital Ocean (so you don't keep paying for it), run: `vagrant destroy`.
+
+*(To manage costs, I think you pay less for storing snapshots. I haven't tried grabbing a snapshot of a droplet and then trying to manage it through the Digital Ocean website.)*
