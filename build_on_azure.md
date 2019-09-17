@@ -21,7 +21,7 @@ Also edit the build bootstrapper:
 
 `sudo nano edit monolithic_build.sh`
 
-and comment out the line that builds the mongo sharded demo; this sometimes seems to get stuck (ctrl-c may help it along) but we don't need it for most of the activities and we can always build just that item later. Comment out by using a `#` prefix the line:
+and comment out the line that builds the mongo sharded demo; this sometimes seems to get stuck (ctrl-c may help it along) but we don't need it for most of the activities and we can always build just that item later. Comment out with a `#` prefix the line:
 
 `# source $BUILDDIR/mongo/sharded/mongo_cluster.sh`
 
