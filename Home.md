@@ -2,6 +2,11 @@ Resources relating to the TM351 VM
 
 ## Building the VM on Remote Hosts
 
+The following pages provide recipes for building or provisioning the TM351 VM on a variety of cloud hosts.
+
+Free credits for using such services are often available. For example, a range of benefits for various providers can be accessed via the [Github Education Pack](https://education.github.com/pack).
+
+
 - [[Manual installation on Azure|build_on_azure]]
-- [[vagrant provisioning on Digital Ocean|vagrant_provision_on_digital_ocean]]
+- [[vagrant provisioning on Digital Ocean|vagrant_provision_on_digital_ocean]] [*$50 over 30 days* free credit for new accounts](https://m.do.co/c/0dc8918c828f)
 
