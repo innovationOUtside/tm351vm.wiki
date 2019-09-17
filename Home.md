@@ -8,5 +8,5 @@ Free credits for using such services are often available. For example, a range o
 
 
 - [[Manual installation on Azure|build_on_azure]]
-- [[vagrant provisioning on Digital Ocean|vagrant_provision_on_digital_ocean]] [*$50 over 30 days* free credit for new accounts](https://m.do.co/c/0dc8918c828f)
+- [[vagrant provisioning on Digital Ocean|vagrant_provision_on_digital_ocean]] [[*$50 over 30 days* free credit for new accounts](https://m.do.co/c/0dc8918c828f)]
 
