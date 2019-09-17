@@ -39,6 +39,4 @@ Go to that `IPaddress:8888` (i.e. port `8888`) and you should see the notebook.
 
 You can use your token (`myImpossiblyHardToGuessToken`) to log in (at the bottom of the page, you could enter the token and set an easier to remember password).
 
-To get to OpenRefine, use `IPaddress:8888/port/3334/`
-
-(the trailing slash is required)
+To get to OpenRefine, use `IPaddress:8888/port/3334/` (the trailing slash is required or the styling breaks).
