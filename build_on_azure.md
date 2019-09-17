@@ -1,4 +1,4 @@
-In Azure, create a new *Ubuntu Server 18.04 LTS* VM in a new resource group (eg `tm351vm`), setting it to use a username and password and enabling the ssh port 22.
+In [Azure](https://portal.azure.com/#home), create a new *Ubuntu Server 18.04 LTS* VM in a new resource group (eg `tm351vm`), setting it to use a username and password and enabling the ssh port 22.
 
 From a terminal on your computer, ssh in (Azure will give you a Connect tab with an ssh connection command) and clone the build repo:
 
