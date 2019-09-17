@@ -16,4 +16,4 @@ Free credits for using such services are often available. For example, a range o
 
 Signing up for offers from the following links may eventually trickle credits back to me to support further exploration of hosting on the corresponding providers:
 
- - [[*$50 over 30 days* free credit on new DIGITAL OCEAN accounts](https://m.do.co/c/0dc8918c828f)]
+ - [*$50 over 30 days* free credit on new DIGITAL OCEAN accounts](https://m.do.co/c/0dc8918c828f)
