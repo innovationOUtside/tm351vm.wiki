@@ -8,5 +8,12 @@ Free credits for using such services are often available. For example, a range o
 
 
 - [[Manual installation on Azure|build_on_azure]]
-- [[vagrant provisioning on Digital Ocean|vagrant_provision_on_digital_ocean]] [[*$50 over 30 days* free credit for new accounts](https://m.do.co/c/0dc8918c828f)]
+- [[vagrant provisioning on Digital Ocean|vagrant_provision_on_digital_ocean]] 
 
+
+
+## Affiliate Links
+
+Signing up for offers from the following links may eventually trickle credits back to me to support further exploration of hosting on the corresponding providers:
+
+ - [[*$50 over 30 days* free credit on new DIGITAL OCEAN accounts](https://m.do.co/c/0dc8918c828f)]
