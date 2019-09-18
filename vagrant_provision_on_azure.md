@@ -46,7 +46,7 @@ cp Vagrantfile.build Vagrantfile
 vagrant up --provider=azure
 ```
 
-9.  Define some security rule to open up the Jupyter port:
+9.  Define a security rule to open up the Jupyter port (the `--nsg-name` can be looked up from the response to `az network nic list -g tm351azuretest`, which returns a JSON list containing one object, the `name` attribute of which gives the required value):
 
 ```
 az network nsg rule create -g tm351azuretest --nsg-name tm351azurevmtest-vagrantNSG --priority 130 --direction Inbound --destination-port-ranges 8888 --access Allow --name port_8888
