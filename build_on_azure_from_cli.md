@@ -9,13 +9,13 @@ This spawns a browser window asking for you to login to your Azure account. Use 
 `az group create --name tm341vm --location uksouth`
 
 # Create the VM
-`az vm create \
+```az vm create \
   --resource-group tm341vm \
   --name vmname \
   --image UbuntuLTS \
   --size Standard_D2S_v3 \
   --admin-username studentadmin \
-  --admin-password USEASTRONGPASSWORDNOTTHISONE`
+  --admin-password USEASTRONGPASSWORDNOTTHISONE```
   
 # Open up Ports
 This configures the azure VM firewall to allow access to Jyputer Labs/Studio. Port 22 is open by default.
