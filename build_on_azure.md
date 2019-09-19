@@ -7,7 +7,7 @@ git clone https://github.com/innovationOUtside/tm351vm --depth 1 --branch=master
 cd ./tm351vm/build/
 ```
 
-Edit the system config file:
+Either, edit the system config file:
 
 `sudo nano jupyter-base/services/jupyter.service`
 
@@ -15,15 +15,25 @@ and at the end of the `ExecStart` line change it to something like:
 
 `--NotebookApp.token=myImpossiblyHardToGuessToken`
 
-Ctrl-x  and Y to save and exit the nano editor.
+then Ctrl-x  and Y to save and exit the nano editor.
 
-Also edit the build bootstrapper:
+Or, let the machine do it:
+
+`sed -i -E "s/--NotebookApp\.token=/--NotebookApp.token=myImpossiblyHardToGuessToken/" jupyter-base/services/jupyter.service`
+
+(Use `sudo sed ...` if you get a permissions error and the change isn't made.)
+
+Also edit the build bootstrapper; again, either:
 
 `sudo nano edit monolithic_build.sh`
 
 and comment out the line that builds the mongo sharded demo; this sometimes seems to get stuck (ctrl-c may help it along) but we don't need it for most of the activities and we can always build just that item later. Comment out with a `#` prefix the line:
 
 `# source $BUILDDIR/mongo/sharded/mongo_cluster.sh`
+
+or:
+
+`sed -i "s/source \$BUILDDIR\/mongo\/sharded\/mongo_cluster\.sh/# source \$BUILDDIR\/mongo\/sharded\/mongo_cluster.sh/" monolithic_build.sh`
 
 Now we can build the environment:
 
