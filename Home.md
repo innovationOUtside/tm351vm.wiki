@@ -1,5 +1,14 @@
 Resources relating to the TM351 VM
 
+## Installing the VM from VagrantCloud
+
+- download and install [Virtualbox](https://www.virtualbox.org/wiki/Downloads);
+- download and install [vagrant](https://www.vagrantup.com/downloads.html);
+- download the [Vagrantfile.vagrantcloud](https://raw.githubusercontent.com/innovationOUtside/tm351vm/master/Vagrantfile.vagrantcloud) from this repo and name the file `Vagrantfile`;
+- on the command line in the directory containing the `Vagrantfile`, run: `vagrant up`.
+
+The first time you run this command, `vagrant` should download and install the virtual machine from VagrantCloud.
+
 ## Building the VM on Remote Hosts
 
 The following pages provide recipes for building or provisioning the TM351 VM on a variety of cloud hosts.
