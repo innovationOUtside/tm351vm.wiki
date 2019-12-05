@@ -16,6 +16,7 @@ The following pages provide recipes for building or provisioning the TM351 VM on
 Free credits for using such services are often available. For example, a range of benefits for various providers can be accessed via the [Github Education Pack](https://education.github.com/pack).
 
 
+- [Launch TM351 VM Button on Azure](https://github.com/rtcn2/tm351vm/tree/master/build/build-azurevm)
 - [[Manual installation on Azure|build_on_azure]]
 - [[Manual installation on Azure from a Windows / Mac / Linux Desktop CLI|build_on_azure_from_cli]]
 - [[vagrant provisioning on Azure|vagrant_provision_on_azure]]
